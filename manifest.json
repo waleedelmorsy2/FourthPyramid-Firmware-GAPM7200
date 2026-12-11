@@ -1,0 +1,45 @@
+{
+  "origin": "https://4fourthpyramid.com",
+  "files": [
+    {
+      "file": "basem2-original.bin",
+      "asset": "gm-original-basem2-original",
+      "size": 11704320,
+      "sha256": "6354b32e8b8c6057e2f991cdecf325909f8b5fdbbd748f915697c3e5c4af3e91",
+      "verified": true,
+      "server": "https://4fourthpyramid.com"
+    },
+    {
+      "file": "horus-original.bin",
+      "asset": "gm-original-horus-original",
+      "size": 12206080,
+      "sha256": "65df13d36c279b5d7fc0bc29c4744c97e0a8822aebf258c2e991bb61e7fdc8af",
+      "verified": true,
+      "server": "https://4fourthpyramid.com"
+    },
+    {
+      "file": "BASEM2-kernel.bin",
+      "asset": "gm-stock-basem2-kernel",
+      "size": 4194304,
+      "sha256": "b080f7af9fe420e177779da5a25484c132d326da3f8ce24c8974ffa41566f86e",
+      "verified": true,
+      "server": "https://4fourthpyramid.com"
+    },
+    {
+      "file": "HORUS-kernel.bin",
+      "asset": "gm-original-horus-kernel",
+      "size": 4194304,
+      "sha256": "c22fbc72772c0355331b0308b472b8d25562c124bc57e980e073d07f0d21f5b5",
+      "verified": true,
+      "server": "https://4fourthpyramid.com"
+    },
+    {
+      "file": "Breed-reference-UNVALIDATED-on-Horus.bin",
+      "asset": "gm-original-breed-reference-unvalidated-on-horus",
+      "size": 524288,
+      "sha256": "67472b65cde38743659efae1b38c515c7fa32c61384aa8b282c12dc061a5e47b",
+      "verified": true,
+      "server": "https://4fourthpyramid.com"
+    }
+  ]
+}
